@@ -1,0 +1,150 @@
+{
+  "config": {
+    "method": "amdf",
+    "frame_ms": 25,
+    "hop_ms": 10,
+    "fmin": 70,
+    "fmax": 400,
+    "edge_penalty": 0.0,
+    "amdf_cutoff": 0.35,
+    "score_smooth": 5,
+    "class_weight": "none",
+    "l2_regularization": 0.001,
+    "mask_smooth": 5,
+    "pitch_smooth": 3,
+    "local_octave_width": 5,
+    "local_octave_ratio": 1.6,
+    "global_octave_ratio": 0.0,
+    "viterbi_emission": 0.01,
+    "viterbi_transition": 0.2
+  },
+  "coefficients": [
+    3.7145308599262856,
+    2.61608670843908,
+    0.5887088359171805
+  ],
+  "feature_mean": [
+    0.2806947412321964,
+    -1.060371240681958
+  ],
+  "feature_std": [
+    0.28886754456984026,
+    0.840871521459341
+  ],
+  "probability_threshold": 0.605,
+  "training_cv": [
+    {
+      "file": "phone_F1",
+      "n_frames": 322,
+      "n_voiced": 149,
+      "tp": 147,
+      "fp": 2,
+      "fn": 6,
+      "precision": 0.9865771812080537,
+      "recall": 0.9607843137254902,
+      "f1": 0.9735099337748345,
+      "F0mean": 215.24407417522977,
+      "F0std": 20.436355034984015,
+      "reference_mean": 217.0,
+      "reference_std": 23.0,
+      "delta_mean": -1.7559258247702303,
+      "delta_std": -2.5636449650159854,
+      "n_F0": 149,
+      "F0_count_each_second": [
+        46,
+        59,
+        44,
+        0
+      ],
+      "minNumF0_per_second": 0,
+      "maxNumF0_per_second": 59,
+      "n_reference_voiced_frames": 153,
+      "delta_count": -4
+    },
+    {
+      "file": "phone_M1",
+      "n_frames": 414,
+      "n_voiced": 233,
+      "tp": 230,
+      "fp": 3,
+      "fn": 14,
+      "precision": 0.9871244635193133,
+      "recall": 0.9426229508196722,
+      "f1": 0.9643605870020965,
+      "F0mean": 122.4503150516202,
+      "F0std": 17.357528886112416,
+      "reference_mean": 122.0,
+      "reference_std": 18.0,
+      "delta_mean": 0.45031505162019414,
+      "delta_std": -0.6424711138875843,
+      "n_F0": 233,
+      "F0_count_each_second": [
+        53,
+        76,
+        79,
+        25,
+        0
+      ],
+      "minNumF0_per_second": 0,
+      "maxNumF0_per_second": 79,
+      "n_reference_voiced_frames": 244,
+      "delta_count": -11
+    },
+    {
+      "file": "studio_F1",
+      "n_frames": 284,
+      "n_voiced": 126,
+      "tp": 119,
+      "fp": 7,
+      "fn": 4,
+      "precision": 0.9444444444444444,
+      "recall": 0.967479674796748,
+      "f1": 0.9558232931726908,
+      "F0mean": 233.3267318752221,
+      "F0std": 36.97175861220044,
+      "reference_mean": 232.0,
+      "reference_std": 40.0,
+      "delta_mean": 1.3267318752220945,
+      "delta_std": -3.028241387799561,
+      "n_F0": 126,
+      "F0_count_each_second": [
+        31,
+        80,
+        15
+      ],
+      "minNumF0_per_second": 15,
+      "maxNumF0_per_second": 80,
+      "n_reference_voiced_frames": 123,
+      "delta_count": 3
+    },
+    {
+      "file": "studio_M1",
+      "n_frames": 271,
+      "n_voiced": 88,
+      "tp": 86,
+      "fp": 2,
+      "fn": 8,
+      "precision": 0.9772727272727273,
+      "recall": 0.9148936170212766,
+      "f1": 0.945054945054945,
+      "F0mean": 116.04769226281132,
+      "F0std": 25.09044909681451,
+      "reference_mean": 113.0,
+      "reference_std": 26.0,
+      "delta_mean": 3.0476922628113243,
+      "delta_std": -0.9095509031854903,
+      "n_F0": 88,
+      "F0_count_each_second": [
+        7,
+        76,
+        5
+      ],
+      "minNumF0_per_second": 5,
+      "maxNumF0_per_second": 76,
+      "n_reference_voiced_frames": 94,
+      "delta_count": -6
+    }
+  ],
+  "macro_f1": 0.9596871897511416,
+  "macro_abs_summary_error_hz": 3.431143346078116
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "comparison_rows": 96,
+  "aggregate_rows": 24,
+  "train_cv_trials_per_method": 128,
+  "old_amdf_model_unchanged": true,
+  "controlled_amdf_matches_previous": true,
+  "exported_frames_match_all_scores": true,
+  "prediction_without_lab": true,
+  "silence_not_voiced": true,
+  "all_f0_in_70_400": true
+}

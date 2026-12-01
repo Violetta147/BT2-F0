@@ -1,0 +1,18 @@
+{
+  "phone_F2": {
+    "wav_sha256": "0855fdac93bcf9eb21a8381cea16e677e64fcf5c4546cafc7ab2fc561e9cc519",
+    "lab_sha256": "694f67d9fa05389593b574455dbbd130eaf3ff44e54847a46a632fd1b6658df9"
+  },
+  "phone_M2": {
+    "wav_sha256": "61857937c1ad0c05ef2df2933af9088b89a1109af00b181876ffe96d59d6d297",
+    "lab_sha256": "372aee9175328999a654c547eb353600e0ba5bf262d57db7eb7fa532f30a94ea"
+  },
+  "studio_F2": {
+    "wav_sha256": "70ee6edf2d80b5e9f2a2ca70aaa7f650dbd05bbf064f2fb9cd4c15bd4c78cb38",
+    "lab_sha256": "b34dfed30f8f59b10d4febef70ec8faa5bc0fac97a863ccd697eb53cf4d93037"
+  },
+  "studio_M2": {
+    "wav_sha256": "237ea1ab4bece6893ff2d2b42962184e35d0a5e60c94188d9e3dd0b84714b681",
+    "lab_sha256": "a88cd1ec912477bb03641fdea5c46dcbafe88a1651e653efa65b922ede38be52"
+  }
+}

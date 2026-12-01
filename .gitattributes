@@ -1,0 +1,7 @@
+# Preserve exact bytes: model metadata contains SHA-256 of WAV/LAB inputs.
+# Automatic newline conversion would invalidate those checks after clone.
+* -text
+*.wav binary
+*.png binary
+*.pptx binary
+*.zip binary

@@ -112,4 +112,3 @@ muốn ghép đủ bài nhóm. Xem [hướng dẫn nộp nhóm](submission/READM
 
 Notebook AMDF cũ đạt test 3,565654%, khác bản AMDF `selected` hiện tại
 3,587313% vì cấu hình hậu xử lý khác. Dùng đúng phiên bản khi đối chiếu.
-
